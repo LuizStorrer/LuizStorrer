@@ -52,4 +52,4 @@ Com experiência prática em **Automação Industrial, SCADA e Telemetria**, des
 #### 📫 Vamos conversar
 
 - **LinkedIn:** [linkedin.com/in/luiz-henrique-storrer-391592208/](https://www.linkedin.com/in/luiz-henrique-storrer-391592208/)
-- **Email:** your-email@example.com
+- **Email:** riquestorrer@gmail.com
